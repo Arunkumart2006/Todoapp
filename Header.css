@@ -1,0 +1,43 @@
+.header{
+    color:white;
+    font-family: sans-serif;
+    background-color: rgba(0, 0, 0, 0.9);
+    margin: 0;
+    text-align: center;
+    font-weight: bold;
+    height: 68px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    font-size: 3em;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    animation-name: sample;
+    animation-duration: 20s;
+    transition: 0.5s;
+}
+@keyframes sample {
+    15%{
+        letter-spacing: 40px;
+    }
+    30%{
+        letter-spacing: 20px;
+    }
+    43%{
+        letter-spacing: 35px;
+    }
+    57%{
+        letter-spacing: 15px;
+    }
+    71%{
+        letter-spacing: 30px;
+    }
+    80%{
+        letter-spacing:10px ;
+    }
+    90%{
+        letter-spacing:20px ;
+    }
+    100%{
+           letter-spacing: 0px;
+    }
+}

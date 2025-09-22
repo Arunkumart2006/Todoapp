@@ -1,0 +1,89 @@
+.formpage{
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    width: 500px;
+    margin: 0 auto;
+    margin-top: 50px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    display: flex;
+}
+
+.Forminput{
+  width: 100%;
+  border: none;
+  display: inline;
+  font-size: 15px;
+
+}
+.Forminput:focus{
+    outline: none;
+}
+.formbutton{
+    display: inline-block;
+    border: none;
+    border-radius: 4px;
+    background-color: #f7ca18;
+    padding: 12px 20px;
+    color: white;
+    cursor: pointer;
+    animation-name:circle ;
+    animation-duration: 100s;
+}
+.formbutton:hover{
+    background-color:black;
+    transition: 0.5s;
+}
+.todos{
+   background-color: white;
+   border-radius: 8px;
+   box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+   width: 500px;
+   margin: 0 auto;
+   padding: 20px;
+   margin-top: 15px;
+}
+.todo{
+   width: 500px;
+   color: #353935;
+   font-size: 20px;
+   margin: 0 auto;
+
+}
+.todoname{
+    font-weight: bold;
+    padding: 20px;
+}
+.line{
+    border: 1px solid #d8d7d7;
+
+}
+.delete{
+    float: right;
+    padding: 12px 20px;
+    border: none;
+    background-color: #f7ca18;
+    color: white;
+    margin-top: -5px;
+    border-radius: 4px;
+    cursor: pointer;
+
+}
+.footer{
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    width: 500px;
+    margin: 0 auto;
+    margin-top: 50px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    display: flex;
+    font-size: 10px;
+}
+.completed {
+  text-decoration: line-through;
+  color: #888;
+  padding: 5px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
